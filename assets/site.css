@@ -707,6 +707,9 @@ figcaption { margin-top: 10px; text-align: center; font-size: 13px; line-height:
   .bars.wide.tax2 .bar-row .l { grid-column: 1 / -1; }
 }
 .bars.wide.tax2 { margin-top: 4px; }
+.gx .rp-l { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: 10px; margin-top: 10px; font-size: 13px; line-height: 1.5; color: var(--body); }
+.gx .rp-l b { color: var(--ink); font-weight: 700; }
+.gx .rp-l + .gx-bar { margin-top: 4px; margin-bottom: 4px; }
 
 .rf-btn { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; margin: 0; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
 .rf-btn:focus-visible { outline: 2px solid var(--hue); outline-offset: 4px; border-radius: 4px; }
