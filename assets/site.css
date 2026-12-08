@@ -795,6 +795,22 @@ figcaption { margin-top: 10px; text-align: center; font-size: 13px; line-height:
   .og.og2 { grid-template-columns: minmax(0, 1fr); }
 }
 
+.mg-top { display: grid; }
+.mg-bot { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 52px; }
+.mg-k { display: block; margin-top: 2px; font-size: 13px; line-height: 1.5; font-weight: 400; color: var(--body); }
+.og-b.mg-gone { background: transparent; box-shadow: none; border: 1.5px dashed var(--mute); color: var(--body); font-weight: 400; }
+.mg-l { font-style: normal; position: absolute; left: calc(50% - 24px); width: 48px; top: 50%; height: 2px; }
+.mg-l::before { content: ""; position: absolute; left: 2px; right: 2px; top: 0; height: 2px; background: var(--ink); }
+.mg-l::after { content: ""; position: absolute; left: 2px; top: -3px; width: 8px; height: 8px; border-left: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg); }
+.og-a.mg-x::before { background: transparent; width: 0; border-left: 2px dashed var(--mute); }
+.og-a.mg-x::after { border-color: var(--mute); }
+.og-a.mg-x span { color: var(--body); font-weight: 400; }
+.og-rl.mg-do { margin-top: 12px; }
+.mg-do .og-h { margin-bottom: 0; min-height: 0; }
+.gx-key .sw.pg { background: var(--panel); box-shadow: inset 0 0 0 1px var(--rule); }
+.og.mg-nf .og-top { padding-top: 0; }
+.og.mg-nf .og-r { top: 17px; }
+
 .rf-btn { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; margin: 0; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
 .rf-btn:focus-visible { outline: 2px solid var(--hue); outline-offset: 4px; border-radius: 4px; }
 .rf-act { flex: none; display: inline-flex; align-items: center; gap: 2px; font-size: 15px; line-height: 1.6; font-weight: 700; color: var(--hue); border: 1px solid var(--rule); border-radius: 999px; padding: 2px 8px 2px 12px; }
