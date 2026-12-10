@@ -845,6 +845,9 @@ figcaption { margin-top: 10px; text-align: center; font-size: 13px; line-height:
 .led.mini.rt-pay td.l { white-space: normal; }
 @media (max-width: 420px) { .led.mini.rt-pay .c-pay { width: 88px; } }
 
+.vt .so-ln, .vt .so-ln + .mg-bot { column-gap: 52px; }
+.tx-track .so-pt.vt-pt { background: var(--bar-hl); }
+
 .rf-btn { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; margin: 0; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
 .rf-btn:focus-visible { outline: 2px solid var(--hue); outline-offset: 4px; border-radius: 4px; }
 .rf-act { flex: none; display: inline-flex; align-items: center; gap: 2px; font-size: 15px; line-height: 1.6; font-weight: 700; color: var(--hue); border: 1px solid var(--rule); border-radius: 999px; padding: 2px 8px 2px 12px; }
